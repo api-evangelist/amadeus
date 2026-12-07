@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Amadeus for Developers is the self-service developer program from Amadeus IT Group, the leading technology provider for the global travel and tourism industry. The Self-Service catalog offers 40+ travel REST APIs across flights, hotels, destination experiences, cars and transfers, market insights, itinerary management, and AI-powered prediction services. APIs use OAuth2 client credentials authentication and are organized into Test (free, capped) and Production (paid, higher TPS) environments. Note: Amadeus has announced the Self-Service developer portal will be decommissioned on 17 July 2026; Enterprise customers retain access to the equivalent Enterprise APIs.
+Amadeus for Developers was the self-service developer program from Amadeus IT Group, a technology provider for the global travel and tourism industry. Amadeus states on developers.amadeus.com that the self-service portal was decommissioned on July 17th and that the site now serves its Enterprise API Portal only, with over 100 Enterprise APIs, including SOAP services, available by request. The REST APIs listed here were published for the self-service program. Their test host, test.api.amadeus.com, no longer resolves and the OpenAPI repository is archived (both checked 2026-11-05).
 
 **Areas:** Travel · Travel Technology · Reservations · Flights · Hotels · Airlines · Hospitality · Tours and Activities · Cars and Transfers · Destination Content · Itinerary Management · Trip Planning
 
@@ -74,11 +74,9 @@ Everything profiled for Amadeus is published on APIs.io rather than in this repo
 
 ### APIs (28)
 
-- [Amadeus Air Traffic API](https://apis.io/apis/amadeus/amadeus-air-traffic-api/) — The air-traffic API from Amadeus — 3 operation(s) for air-traffic.
 - [Amadeus Airlines API](https://apis.io/apis/amadeus/amadeus-airlines-api/) — The airlines API from Amadeus — 1 operation(s) for airlines.
 - [Amadeus Airport Ontime Prediction API](https://apis.io/apis/amadeus/amadeus-airport-ontime-prediction-api/) — The airport-ontime-prediction API from Amadeus — 1 operation(s) for airport-ontime-prediction.
 - [Amadeus Availibility API](https://apis.io/apis/amadeus/amadeus-availibility-api/) — The Availibility API from Amadeus — 1 operation(s) for availibility.
-- [Amadeus Booking API](https://apis.io/apis/amadeus/amadeus-booking-api/) — The Booking API from Amadeus — 6 operation(s) for booking.
 - [Amadeus Category Rated Areas API](https://apis.io/apis/amadeus/amadeus-category-rated-areas-api/) — The category-rated-areas API from Amadeus — 1 operation(s) for category-rated-areas.
 - [Amadeus Checkin Links API](https://apis.io/apis/amadeus/amadeus-checkin-links-api/) — The checkin-links API from Amadeus — 1 operation(s) for checkin-links.
 - [Amadeus City API](https://apis.io/apis/amadeus/amadeus-city-api/) — The City API from Amadeus — 1 operation(s) for city.
@@ -92,16 +90,18 @@ Everything profiled for Amadeus is published on APIs.io rather than in this repo
 - [Amadeus Flights API](https://apis.io/apis/amadeus/amadeus-flights-api/) — The flights API from Amadeus — 1 operation(s) for flights.
 - [Amadeus Hotel Ratings API](https://apis.io/apis/amadeus/amadeus-hotel-ratings-api/) — Sentiments about Hotels.
 - [Amadeus Hotels API](https://apis.io/apis/amadeus/amadeus-hotels-api/) — The Hotels API from Amadeus — 3 operation(s) for hotels.
-- [Amadeus Location API](https://apis.io/apis/amadeus/amadeus-location-api/) — The location API from Amadeus — 3 operation(s) for location.
 - [Amadeus OAuth2 Access Token API](https://apis.io/apis/amadeus/amadeus-oauth2-access-token-api/) — The OAuth2 Access Token API from Amadeus — 2 operation(s) for oauth2 access token.
 - [Amadeus Price Metrics API](https://apis.io/apis/amadeus/amadeus-price-metrics-api/) — The price-metrics API from Amadeus — 1 operation(s) for price-metrics.
 - [Amadeus Recommended Locations API](https://apis.io/apis/amadeus/amadeus-recommended-locations-api/) — The recommended-locations API from Amadeus — 1 operation(s) for recommended-locations.
-- [Amadeus Retrieve API](https://apis.io/apis/amadeus/amadeus-retrieve-api/) — The Retrieve API from Amadeus — 3 operation(s) for retrieve.
-- [Amadeus Search API](https://apis.io/apis/amadeus/amadeus-search-api/) — The Search API from Amadeus — 7 operation(s) for search.
-- [Amadeus Shopping API](https://apis.io/apis/amadeus/amadeus-shopping-api/) — The Shopping API from Amadeus — 6 operation(s) for shopping.
 - [Amadeus Trip Purpose Prediction API](https://apis.io/apis/amadeus/amadeus-trip-purpose-prediction-api/) — The trip-purpose-prediction API from Amadeus — 1 operation(s) for trip-purpose-prediction.
 - [Amadeus Hotel Content API](https://apis.io/apis/amadeus/amadeus-hotel-content-api/) — Operations for retrieving detailed hotel property content.
 - [Amadeus Hotel Media API](https://apis.io/apis/amadeus/amadeus-hotel-media-api/) — Operations for retrieving hotel media assets including images and videos.
+- [Amadeus Air Traffic API](https://apis.io/apis/amadeus/amadeus-air-traffic-api/) — The air-traffic API from Amadeus — 3 operation(s) for air-traffic.
+- [Amadeus Booking API](https://apis.io/apis/amadeus/amadeus-booking-api/) — The Booking API from Amadeus — 6 operation(s) for booking.
+- [Amadeus Location API](https://apis.io/apis/amadeus/amadeus-location-api/) — The Location API from Amadeus — 3 operation(s) for location.
+- [Amadeus Retrieve API](https://apis.io/apis/amadeus/amadeus-retrieve-api/) — The Retrieve API from Amadeus — 3 operation(s) for retrieve.
+- [Amadeus Search API](https://apis.io/apis/amadeus/amadeus-search-api/) — The Search API from Amadeus — 7 operation(s) for search.
+- [Amadeus Shopping API](https://apis.io/apis/amadeus/amadeus-shopping-api/) — The Shopping API from Amadeus — 6 operation(s) for shopping.
 
 ### Published properties
 
@@ -135,12 +135,6 @@ Multi-step workflows that chain operations into a business task.
 Event-driven and webhook contracts.
 
 - [Review](https://apis.io/asyncapis/amadeus/review/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/amadeus/](https://apis.io/graphqls/amadeus/amadeus-graphql/)
 
 #### Agentic access (1)
 
@@ -286,6 +280,37 @@ Postman and Open Collection request collections.
 - [Flight Choice Prediction](https://apis.io/collections/amadeus/open-amadeus-flight-choice-prediction/)
 - …and 81 more published on APIs.io
 
+#### Overlays (28)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Amadeus Air Traffic Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-air-traffic-api-phrasing-overlay/)
+- [Amadeus Airlines Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-airlines-api-phrasing-overlay/)
+- [Amadeus Airport Ontime Prediction Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-airport-ontime-prediction-api-phrasing-overlay/)
+- [Amadeus Availibility Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-availibility-api-phrasing-overlay/)
+- [Amadeus Booking Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-booking-api-phrasing-overlay/)
+- [Amadeus Category Rated Areas Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-category-rated-areas-api-phrasing-overlay/)
+- [Amadeus Checkin Links Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-checkin-links-api-phrasing-overlay/)
+- [Amadeus City Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-city-api-phrasing-overlay/)
+- [Amadeus Destinations Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-destinations-api-phrasing-overlay/)
+- [Amadeus Direct Destinations Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-direct-destinations-api-phrasing-overlay/)
+- [Amadeus Display Seatmaps Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-display-seatmaps-api-phrasing-overlay/)
+- [Amadeus Flight Choice Prediction Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-flight-choice-prediction-api-phrasing-overlay/)
+- [Amadeus Flight Dates Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-flight-dates-api-phrasing-overlay/)
+- [Amadeus Flight Delay Prediction Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-flight-delay-prediction-api-phrasing-overlay/)
+- [Amadeus Flight Destinations Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-flight-destinations-api-phrasing-overlay/)
+- [Amadeus Flights Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-flights-api-phrasing-overlay/)
+- [Amadeus Hotel Content Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-hotel-content-api-phrasing-overlay/)
+- [Amadeus Hotel Media Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-hotel-media-api-phrasing-overlay/)
+- [Amadeus Hotel Ratings Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-hotel-ratings-api-phrasing-overlay/)
+- [Amadeus Hotels Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-hotels-api-phrasing-overlay/)
+- [Amadeus Location Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-location-api-phrasing-overlay/)
+- [Amadeus Oauth2 Access Token Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-oauth2-access-token-api-phrasing-overlay/)
+- [Amadeus Price Metrics Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-price-metrics-api-phrasing-overlay/)
+- [Amadeus Recommended Locations Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-recommended-locations-api-phrasing-overlay/)
+- [Amadeus Retrieve Api Phrasing Overlay](https://apis.io/overlays/amadeus/amadeus-retrieve-api-phrasing-overlay/)
+- …and 3 more published on APIs.io
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -293,10 +318,11 @@ Spectral rulesets for the provider's contracts.
 - [Amadeus — jsonschema rules](https://apis.io/rules/amadeus/amadeus-jsonschema-spectral-rules/)
 - [Amadeus API Rules](https://apis.io/rules/amadeus/amadeus-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Amadeus Authentication](https://apis.io/security/amadeus/amadeus-authentication/)
 - [Amadeus Domain Security](https://apis.io/security/amadeus/amadeus-domain-security/)
 - [Amadeus Vulnerability Disclosure](https://apis.io/security/amadeus/amadeus-vulnerability-disclosure/)
 
@@ -328,24 +354,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://developers.amadeus.com/pricing)
 - [Support](https://developers.amadeus.com/support)
 - [Blog](https://developers.amadeus.com/blog)
+- [Security](https://amadeus.com/en/policies/security-policy)
 - [Terms of service](https://developers.amadeus.com/terms-of-use-api)
 - [Privacy policy](https://amadeus.com/en/policies/privacy-policy)
 - [GitHub](https://github.com/amadeus4dev)
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.5** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
 | Contract quality | 62.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.1 |
 | Developer ergonomics | 45.2 |
 | Access clarity | 13.2 |
 
-**Agent readiness 33.5** — agent-ready
+**Agent readiness 31.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -368,6 +395,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
 
 **Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
 
